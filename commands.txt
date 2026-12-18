@@ -1,0 +1,8 @@
+docker run -d --name sonarqube -p 9000:9000 sonarqube:community
+
+  
+npx sonar-scanner \
+  -Dsonar.projectKey=my-project \
+  -Dsonar.sources=. \
+  -Dsonar.host.url=http://localhost:9000 \
+  -Dsonar.token=YOUR_TOKEN
